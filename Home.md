@@ -3,6 +3,6 @@ If you were brought here by mistake, click [this link](http://dl.dropboxusercont
       
 ***
 
-The a-name repository is where you can simply mess around and do whatever you'd like.  However, you may not steal [my unicorn](http://github.com/unicorn.png).  Thank you for your consideration!  
+The a-name repository is where you can simply mess around and do whatever you'd like.   
   
 Have a nice day!
